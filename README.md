@@ -32,5 +32,11 @@
 
 ### ShopVista Project 
 - from 11 nov 
+- Proccess dimesnsion and fact tables in BRONZE -> SILVER -> GOLD
+- till 29 Nov completed , entire pipeline orchestration and assignments
+- still assigments are running per day each (12 assignments)
+
+### Snowflake 
+- from 7 Dec 
 
 
