@@ -37,6 +37,6 @@
 - still assigments are running per day each (12 assignments)
 
 ### Snowflake 
-- from 7 Dec 
+- from 7 Dec -> 10 Dec (Introduction of Snowflake )
 
 
