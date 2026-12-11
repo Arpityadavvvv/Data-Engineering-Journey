@@ -37,6 +37,8 @@
 - still assigments are running per day each (12 assignments)
 
 ### Snowflake 
-- from 7 Dec -> 10 Dec (Introduction of Snowflake )
+- from 7 Dec -> 10 Dec (Introduction of Snowflake , Basics of Snowflake)
+- from 10 Dec -> 11 Dec ( Integration , COPY-INTO , Snowpipe , Timetravel , Zero-Copy Cloning)
+- Snowflake is Completed 
 
 
