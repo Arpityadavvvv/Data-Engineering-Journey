@@ -39,6 +39,11 @@
 ### Snowflake 
 - from 7 Dec -> 10 Dec (Introduction of Snowflake , Basics of Snowflake)
 - from 10 Dec -> 11 Dec ( Integration , COPY-INTO , Snowpipe , Timetravel , Zero-Copy Cloning)
-- Snowflake is Completed 
+- Snowflake is Completed
+
+### Airflow
+- from 20 Dec - > 30 Dec (Introduction to airflow , Components and need of airflow)
+- Docker installations got failed , will try one more after cleaning c drive
+- Spark assignments 
 
 
